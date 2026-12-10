@@ -1,5 +1,9 @@
 # European Option Pricing with Black-Scholes
 
+## License and commercial use
+
+Amanda Achiangia reserves all rights to her original project materials. Commercial use requires her prior express written permission. See the [license](LICENSE) for details.
+
 This project implements the Black-Scholes model to price European call and put options and analyze sensitivity using the Greeks (Delta, Gamma, Vega).
 
 ## Features
